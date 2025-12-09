@@ -1,0 +1,71 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Byte-compiled / cache
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+
+# VSCode settings
+.vscode/
+
+# -----------------------------
+# Jupyter Notebook
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb~
+
+# -----------------------------
+# Logs & temp files
+# -----------------------------
+*.log
+*.tmp
+*.temp
+*.swp
+
+# -----------------------------
+# Model artifacts
+# -----------------------------
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+checkpoints/
+artifacts/
+artifacts_common/
+artifacts_ResNet/
+
+# Training history / metadata
+training_hist.json
+
+# -----------------------------
+# Image datasets
+# -----------------------------
+images/
+train/
+valid/
+
+# Ignore uploaded images (Flask)
+static/uploads/
+uploads/
+
+# -----------------------------
+# OS / Editor files
+# -----------------------------
+.DS_Store
+Thumbs.db

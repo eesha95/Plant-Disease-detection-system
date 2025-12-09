@@ -1,0 +1,6 @@
+Flask>=2.0
+tensorflow>=2.11   # or the TF version used to create your .keras model
+numpy
+Pillow
+werkzeug
+scikit-learn       # only if you use a .pkl scikit model

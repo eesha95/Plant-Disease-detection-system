@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plant Disease Detection</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #d9fdd3, #a6e3a1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            width: 420px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+            animation: fadeIn 0.7s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 10px;
+            color: #2f5d2c;
+        }
+
+        p {
+            font-size: 15px;
+            color: #4f6f52;
+        }
+
+        .upload-box {
+            margin-top: 20px;
+            padding: 30px;
+            border: 2px dashed #5cb85c;
+            border-radius: 15px;
+            cursor: pointer;
+            background-color: #f7fff5;
+            transition: 0.3s;
+        }
+
+        .upload-box:hover {
+            background-color: #e8ffe5;
+        }
+
+        input[type="file"] {
+            margin-top: 15px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 30px;
+            font-size: 16px;
+            border: none;
+            background: #4caf50;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #449d48;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🌿 Plant Disease Detector</h2>
+    <p>Upload a plant leaf image to detect disease.</p>
+
+    <form action="/predict" method="POST" enctype="multipart/form-data">
+        <div class="upload-box">
+            <p><b>Click to Upload Image</b></p>
+            <input type="file" name="file" required>
+        </div>
+
+        <button type="submit">Analyze Leaf</button>
+    </form>
+</div>
+
+</body>
+</html>
+
